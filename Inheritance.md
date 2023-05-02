@@ -1,0 +1,2 @@
+# Inheritance:
+Inheritance is defined as the process of creating a new class and giving it access to all of the data from a previous class. This type of transferring data between classes is utilized when classes have a "Kind of" relationship, which means that one class is a type of another. For example, a sword is a kind of weapon, so a sword class and weapon class might want to use inheritance. 
