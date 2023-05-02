@@ -1,4 +1,4 @@
-# Constructor
+# Constructor:
 A constructor is defined as an initializer for the data members of a class that has the same name as the class. If the constructor does not pass in anything, then it is consider default. Constructors are called when an object is created.
 ## Example Code:
 1. class Example {
