@@ -1,0 +1,2 @@
+# Virtual:
+Virtual is the keyword that is allows for dynamic polymorphism to happen. When a function is being overridden with pointers, the virtual keyword indicates which function should be used. It indicates intent to the computer that overriding is attempting to be done. Without the virtual keyword, dynamic polymorphism cannot be achieved. 
