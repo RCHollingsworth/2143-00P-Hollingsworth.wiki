@@ -1,0 +1,2 @@
+# Class:
+A Class is a data structure created by a programmer that is default set to a private data type. It encapsulates methods and data that get utilized inside the class. Functionally it is a template for creating objects that have state in memory. 
