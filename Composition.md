@@ -1,0 +1,2 @@
+# Composition:
+Composition is defined as a way a programmer can share information between classes. Instead of inheritance, the programmer determines that one class "Has a" feature of another class, as opposed to determining it is a "Kind of" another class. A programmer achieves this by making an object of one class apart of an instance of another. For example, a character has a weapon, so composition would be ideal between a character and weapons class. While a barbarian is a kind of character, so inheritance would be necessary there. 
