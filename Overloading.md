@@ -1,0 +1,2 @@
+# Overloading:
+Overloading is defined as creating multiple of a function with the same name but passing in a different set of parameters. This can happen inside or outside of a class that has the function with the same name. In the "friend" definition there is an example of overloading the output stream operator to print out integers differently. 
