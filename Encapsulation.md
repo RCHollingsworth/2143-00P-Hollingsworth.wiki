@@ -1,2 +1,2 @@
-# Encapsulation
+# Encapsulation:
 Encapsulation is defined as the process of hiding implementation methods of a class from a user to make the program simpler and more efficient. There are a few reasons for encapsulation. Some of those reasons are security risks, ensuring the user does not mess up the system, and making a program more understandable.
