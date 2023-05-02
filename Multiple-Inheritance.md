@@ -1,0 +1,2 @@
+# Multiple Inheritance:
+Multiple Inheritance is a type of inheritance that happens when a child class has two or more parent classes. For example, a class called salt might inherit from two parent classes sodium and chloride. 
