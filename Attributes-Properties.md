@@ -1,0 +1,2 @@
+# Attributes/Properties:
+Attributes and Properties are defined as data members of a class or object that hold specific information about an object's state. They can also be thought of as characteristics of a class, as opposed to behaviors. 
