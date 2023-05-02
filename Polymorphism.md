@@ -1,0 +1,2 @@
+# Polymorphism:
+Polymorphism is the idea of using an object from one class in another class to make a program more efficient and use less code. Polymorphism is usually used by implementing inheritance or using the virtual keyword. 
