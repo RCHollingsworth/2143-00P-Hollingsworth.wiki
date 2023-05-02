@@ -1,2 +1,2 @@
-# Abstraction
+# Abstraction:
  Abstraction is defined as a technique of programming where a programmer hides everything that is not an essential feature of an object. Programmers do this by using abstract classes and pure virtual functions. They do this to make things more efficient and to reduce the overall complexity of a program.
